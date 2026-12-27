@@ -1,0 +1,18 @@
+{
+  "name": "hono-go-demo",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "go run github.com/syumai/workers-go/cmd/workers-assets-gen -mode=go && GOOS=js GOARCH=wasm go build -o ./build/app.wasm .",
+    "dev": "cf dev",
+    "deploy": "cf deploy"
+  },
+  "dependencies": {
+    "hono": "^4.13.28"
+  },
+  "devDependencies": {
+    "cf": "1.2.0",
+    "wrangler": "^4.176.0"
+  }
+}
